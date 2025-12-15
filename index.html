@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Principal - Projeto Fim de Ano</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0a0a2a;
+      color: white;
+      font-family: system-ui, sans-serif;
+      text-align: center;
+    }
+
+    iframe {
+      width: 100%;
+      height: 90vh;
+      border: none;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="carregar('/Christmas/index.html')">Natal</button>
+  <button onclick="carregar('/NewYears/index.html')">Ano Novo</button>
+
+  <iframe id="frame" src="/Christmas/index.html"></iframe>
+
+  <script>
+    function carregar(pagina) {
+      document.getElementById("frame").src = pagina;
+    }
+  </script>
+
+</body>
+</html>
